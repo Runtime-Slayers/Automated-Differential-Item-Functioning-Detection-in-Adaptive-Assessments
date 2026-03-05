@@ -1,0 +1,252 @@
+{
+  "paper": "P13 \u2014 Automated DIF Detection via Machine Learning",
+  "method": "Mantel-Haenszel log-odds-ratio with ETS criteria (|LOR|>0.638 = DIF-B/C)",
+  "real_data_source": "UCI Student Performance Dataset",
+  "citation": "Cortez, P., & Silva, A. (2008). Using data mining to predict secondary school student performance.",
+  "results": {
+    "student_performance_math": {
+      "source": "https://archive.ics.uci.edu/ml/machine-learning-databases/00320/student.zip",
+      "n_students": 395,
+      "n_items_analyzed": 13,
+      "item_names": [
+        "G1",
+        "G2",
+        "G3",
+        "studytime",
+        "failures",
+        "absences",
+        "freetime",
+        "goout",
+        "Dalc",
+        "Walc",
+        "health",
+        "famrel",
+        "traveltime"
+      ],
+      "gender_dif": {
+        "n_flagged_items": 6,
+        "flagged_pct": 46.15384615384615,
+        "mean_score_M": 33.219251336898395,
+        "mean_score_F": 30.97596153846154,
+        "ttest_t": 2.0149944338180665,
+        "ttest_p": 0.04458573079331847,
+        "items": [
+          {
+            "item": 0,
+            "mh_log_odds_ratio": 3.9378069612580333,
+            "mh_chi2": 27.780103228627674,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 1,
+            "mh_log_odds_ratio": 5.351899773485873,
+            "mh_chi2": 38.010503116558375,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 2,
+            "mh_log_odds_ratio": 4.746639563676669,
+            "mh_chi2": 31.93073916555792,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 3,
+            "mh_log_odds_ratio": 0.11655189994989823,
+            "mh_chi2": 1.5515927851318358,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 4,
+            "mh_log_odds_ratio": 5.164196882804801,
+            "mh_chi2": 85.9513449728669,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 5,
+            "mh_log_odds_ratio": 0.3843613376974597,
+            "mh_chi2": 1.219249639112769,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 6,
+            "mh_log_odds_ratio": 0.017034910499767242,
+            "mh_chi2": 27.877834414476137,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 7,
+            "mh_log_odds_ratio": 0.23557066462259746,
+            "mh_chi2": 10.592062520372787,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 8,
+            "mh_log_odds_ratio": 5.164196882804801,
+            "mh_chi2": 85.9513449728669,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 9,
+            "mh_log_odds_ratio": -0.11864838118323279,
+            "mh_chi2": 7.287394934488484,
+            "dif_direction": "favors_focal",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 10,
+            "mh_log_odds_ratio": 0.014819637501987136,
+            "mh_chi2": 1.8606449345852896,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 11,
+            "mh_log_odds_ratio": 0.09052361715806034,
+            "mh_chi2": 18.983285086890994,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 12,
+            "mh_log_odds_ratio": 5.164196882804801,
+            "mh_chi2": 85.9513449728669,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          }
+        ]
+      },
+      "ses_dif": {
+        "n_flagged_items": 6,
+        "flagged_pct": 46.15384615384615,
+        "items": [
+          {
+            "item": 0,
+            "mh_log_odds_ratio": 3.7597542820112873,
+            "mh_chi2": 22.587081923510734,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 1,
+            "mh_log_odds_ratio": 5.444150228737725,
+            "mh_chi2": 35.481880119100644,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 2,
+            "mh_log_odds_ratio": 4.382677459375373,
+            "mh_chi2": 29.112030738063,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 3,
+            "mh_log_odds_ratio": 0.1331480421378517,
+            "mh_chi2": 14.890107808603025,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 4,
+            "mh_log_odds_ratio": 4.996694499822506,
+            "mh_chi2": 72.46509778005972,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 5,
+            "mh_log_odds_ratio": 0.09045789438703461,
+            "mh_chi2": 0.7118087655599586,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 6,
+            "mh_log_odds_ratio": 0.1405963747694079,
+            "mh_chi2": 16.185547650920455,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 7,
+            "mh_log_odds_ratio": 0.2871251500259678,
+            "mh_chi2": 13.833182717645077,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 8,
+            "mh_log_odds_ratio": 4.996694499822506,
+            "mh_chi2": 72.46509778005972,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          },
+          {
+            "item": 9,
+            "mh_log_odds_ratio": -0.10308171839782593,
+            "mh_chi2": 2.4682400305256613,
+            "dif_direction": "favors_focal",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 10,
+            "mh_log_odds_ratio": 0.13932069553238957,
+            "mh_chi2": 0.17140592516999228,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 11,
+            "mh_log_odds_ratio": -0.01849842876865404,
+            "mh_chi2": 10.63563129570462,
+            "dif_direction": "favors_focal",
+            "dif_magnitude": "A",
+            "dif_flag": false
+          },
+          {
+            "item": 12,
+            "mh_log_odds_ratio": 4.996694499822506,
+            "mh_chi2": 72.46509778005972,
+            "dif_direction": "favors_reference",
+            "dif_magnitude": "C",
+            "dif_flag": true
+          }
+        ]
+      }
+    }
+  }
+}
