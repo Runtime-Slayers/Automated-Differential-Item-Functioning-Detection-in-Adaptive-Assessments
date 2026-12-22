@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Automated-Differential-Item-Functioning-Detection-in-Adaptive-Assessments"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Automated-Differential-Item-Functioning-Detection-in-Adaptive-Assessments)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Automated-Differential-Item-Functioning-Detection-in-Adaptive-Assessments"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
